@@ -9,10 +9,8 @@ Open **Releases** and choose one of the two files under **Assets**.
 | File | How to get started |
 | --- | --- |
 | `Tabora-Setup-x64.exe` | Run the setup wizard. You can choose the installation folder, create a desktop shortcut, and enable automatic startup. Administrator privileges are not required. |
-| `Tabora-Portable-x64.zip` | Extract the archive to a folder with write permissions and run `Tabora.exe`. Your selected theme is stored in `theme.json` alongside the application. |
 
-Tested on Windows 10 22H2 x64. Windows 11 has not been tested yet. Neither the application nor the installer is digitally signed. To verify your download, compare its SHA-256 checksum with `SHA256SUMS.txt` provided in the same release.
-
+Tested on Windows 10 22H2 x64. Windows 11 has not been tested yet. Neither the application nor the installer is digitally signed.
 ## How to work with windows
 
 1. Launch Tabora. Its icon will appear in the system tray.

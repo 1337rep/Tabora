@@ -1,28 +1,30 @@
 # Tabora
 
-Tabora combines windows from different applications into a single tabbed group. You can keep your browser, a text document, and File Explorer together and switch between them using a shared tab bar.
+Tabora объединяет окна разных приложений в группу с вкладками. Держите браузер, документ и Проводник на одной панели и переключайтесь между ними одним щелчком.
 
-## Download for Windows x64
+## Скачать Tabora v1.0.0 для Windows x64
 
-Open **Releases** and choose one of the two files under **Assets**.
-
-| File | How to get started |
+| Вариант | Как запустить |
 | --- | --- |
-| `Tabora-Setup-x64.exe` | Run the setup wizard. You can choose the installation folder, create a desktop shortcut, and enable automatic startup. Administrator privileges are not required. |
+| [Установщик](https://github.com/1337rep/Tabora/releases/download/v1.0.0/Tabora-Setup-x64.exe) | Запустите мастер установки. Права администратора не нужны. |
+| [Portable ZIP](https://github.com/1337rep/Tabora/releases/download/v1.0.0/Tabora-Portable-x64.zip) | Распакуйте архив в папку с правом записи и запустите `Tabora.exe`. Выбранная тема хранится рядом с программой в `theme.json`. |
 
-Tested on Windows 10 22H2 x64. Windows 11 has not been tested yet. Neither the application nor the installer is digitally signed.
-## How to work with windows
+[Страница выпуска](https://github.com/1337rep/Tabora/releases/tag/v1.0.0) · [Контрольные суммы SHA-256](https://github.com/1337rep/Tabora/releases/download/v1.0.0/SHA256SUMS.txt)
 
-1. Launch Tabora. Its icon will appear in the system tray.
-2. Drag a window by its title bar onto another window's title bar. Hold it there for about half a second and release when the hint appears.
-3. Click a tab to switch between windows. To move the entire group, drag an empty area of the tab bar.
-4. To detach a window, drag its tab outside the tab bar.
-5. Click **×** on the right side of the tab bar. **No, ungroup** keeps the windows open individually. **Yes, close** asks the applications to close their windows. Press **Esc** to cancel.
+Выпуск проверен на Windows 10 22H2 x64. Windows 11 пока не проверялась. Программа и установщик не подписаны, поэтому Windows может показать предупреждение.
 
-To change the theme, right-click the tab bar or the Tabora system tray icon. System, light, and dark themes are available.
+## Как пользоваться
 
-## Updating and uninstalling
+1. Запустите Tabora. Её значок появится в области уведомлений.
+2. Перетащите окно за заголовок на заголовок другого окна. Подержите около полусекунды и отпустите мышь, когда появится подсказка.
+3. Нажмите вкладку, чтобы переключить окно. Чтобы переместить всю группу, потяните за свободное место на панели вкладок.
+4. Чтобы отделить окно, перетащите его вкладку за пределы панели. Кнопка **×** справа открывает диалог. **Нет, разделить** оставляет окна открытыми отдельно. **Да, закрыть** запрашивает закрытие всех окон группы. **Esc** отменяет действие.
 
-Select **Exit Tabora** from the system tray menu. Grouped windows will remain open individually. Then run the new installer or replace the extracted portable executable, keeping your `theme.json` file.
+Системная, светлая и тёмная темы доступны по правому щелчку на панели вкладок или значке Tabora в области уведомлений.
 
-The installed version can be uninstalled through Windows app settings. To remove the portable version, simply exit Tabora and delete its files.
+## Обновление и удаление
+
+Перед обновлением или удалением выберите **Выход из Tabora**. Окна группы останутся открытыми отдельно.
+
+- Для обновления установленной версии запустите новый установщик. Для удаления откройте список установленных приложений в параметрах Windows.
+- Для обновления Portable замените `Tabora.exe`, сохранив `theme.json`. Для удаления Portable достаточно удалить распакованную папку после выхода из программы.
